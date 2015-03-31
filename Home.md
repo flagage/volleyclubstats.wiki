@@ -5,7 +5,7 @@ Ce site a pour vocation de faciliter le suivi des évolutions et vous offre un e
 Je vais ici vous décrire le fonctionnement du site et si vous avez des questions ou si vous etes perdu n'hesitez pas à nous contacter, pour cela une adresse à votre disposition:
 
 
-*volleyclubstats@asvtv.fr*
+*volleyclubstats@gmail.com*
 
 Les fonctions du site sont donc:
 
